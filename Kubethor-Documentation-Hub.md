@@ -35,10 +35,10 @@ Kubethor aims to create a user-friendly web-based tool that harnesses the flexib
 ## Kubethor Highlights
 <img src="https://github.com/sassoftware/kubethor/assets/30551575/32f53edd-de18-455f-8a60-bdf3c0711ca7" width="800" height="375">
 <img src="https://github.com/sassoftware/kubethor/assets/30551575/eb1ed344-5fe4-4691-8f89-04fd1576f409" width="800" height="375">
-<img src="https://github.com/sassoftware/kubethor/assets/30551575/57434336-d4dd-4412-ad0b-c89537f821a2" width="595" height="275">
-<img src="https://github.com/sassoftware/kubethor/assets/30551575/cce00ec2-c241-4eed-81f0-da924f111f97" width="595" height="275">
-<img src="https://github.com/sassoftware/kubethor/assets/30551575/e28c32f6-77ea-45fb-8690-6e83fb82b012" width="595" height="275">
-<img src="https://github.com/sassoftware/kubethor/assets/30551575/50daa814-22d0-42c0-ba7d-32c3f3f26102" width="595" height="275">
+<img src="https://github.com/sassoftware/kubethor/assets/30551575/57434336-d4dd-4412-ad0b-c89537f821a2" width="800" height="375">
+<img src="https://github.com/sassoftware/kubethor/assets/30551575/cce00ec2-c241-4eed-81f0-da924f111f97" width="800" height="375">
+<img src="https://github.com/sassoftware/kubethor/assets/30551575/e28c32f6-77ea-45fb-8690-6e83fb82b012" width="800" height="375">
+<img src="https://github.com/sassoftware/kubethor/assets/30551575/50daa814-22d0-42c0-ba7d-32c3f3f26102" width="800" height="375">
 
 
 
