@@ -41,6 +41,8 @@ Kubethor aims to create a user-friendly web-based tool that harnesses the flexib
 <img src="https://github.com/sassoftware/kubethor/assets/30551575/50daa814-22d0-42c0-ba7d-32c3f3f26102" width="800" height="375">
 
 
+Further project details can be obtained from the video below:
+[Kubethor: Kubernetes Management Web Application | Open Source Project - YouTube](https://www.youtube.com/watch?v=Lt12M7kNoPE)
 
 ## Contact Information
 Project Maintainers
